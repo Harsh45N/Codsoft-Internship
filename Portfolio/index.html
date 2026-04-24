@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background: linear-gradient(to right, #444, #222);
+    color: white;
+}
+
+.hero img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+}
+
+.btn {
+    background: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+section {
+    padding: 25px 30px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.about img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #f4f4f4;
+    padding: 8px;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background: #eee;
+    margin: 4px 0;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.project {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.contact {
+    background: #222;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media(max-width: 768px) {
+    .hero, .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h2>My Portfolio</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div>
+        <h1>Harsh Singh</h1>
+        <p>Frontend Developer | HTML | CSS</p>
+        <button class="btn">Hire Me</button>
+    </div>
+    <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="profile">
+</div>
+
+<section id="about" class="about">
+    <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="profile">
+    <div>
+        <h2>About Me</h2>
+        <p>Computer Science & Engineering student passionate about web development.</p>
+        <button class="btn">Download Resume</button>
+    </div>
+</section>
+
+<section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+        <div class="project">
+            <h3>Calculator</h3>
+            <p>Basic calculator using HTML, CSS, JS</p>
+        </div>
+        <div class="project">
+            <h3>Portfolio</h3>
+            <p>Personal website</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: harsh@gmail.com</p>
+</section>
+
+</body>
+</html>

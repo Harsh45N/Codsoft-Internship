@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#f6f7fb;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+  background:white;
+}
+
+.logo{
+  font-weight:700;
+  font-size:22px;
+}
+
+nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:#333;
+  font-size:14px;
+}
+
+.nav-btn{
+  background:#ff3d7f;
+  color:white;
+  padding:10px 20px;
+  border-radius:25px;
+}
+
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:80px;
+}
+
+.hero-text h1{
+  font-size:56px;
+  font-weight:700;
+  line-height:1.1;
+}
+
+.hero-text p{
+  margin:20px 0;
+  color:#666;
+  max-width:500px;
+  font-size:16px;
+}
+
+.hero-text button{
+  background:#ff3d7f;
+  color:white;
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero-text button:hover{
+  background:#e63270;
+}
+
+.hero-img{
+  position:relative;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 20px 50px rgba(0,0,0,0.1);
+  width:420px;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  margin:10px 0;
+}
+
+.bar{
+  height:8px;
+  border-radius:10px;
+}
+
+.green{background:#00c875; width:70%;}
+.orange{background:#fdab3d; width:50%;}
+.blue{background:#579bfc; width:80%;}
+.red{background:#e2445c; width:40%;}
+
+.stats{
+  text-align:center;
+  padding:50px;
+  font-size:20px;
+}
+
+@media(max-width:900px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+    padding:40px;
+  }
+
+  header{
+    padding:20px;
+  }
+
+  .card{
+    margin-top:30px;
+    width:100%;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CodSoft</div>
+  <nav>
+    <a href="#">Product</a>
+    <a href="#">Use Cases</a>
+    <a href="#">Remote Work</a>
+    <a href="#">Pricing</a>
+    <a href="#">Login</a>
+    <a href="#" class="nav-btn">Create Free Account</a>
+  </nav>
+</header>
+
+<section class="hero">
+
+  <div class="hero-text">
+    <h1>Where teams<br>get work done</h1>
+    <p>
+      A powerful platform to manage projects, workflows, and daily tasks.
+      Designed for teams who want to move faster and stay organized.
+    </p>
+    <button>Create Free Account →</button>
+  </div>
+
+  <div class="hero-img">
+    <div class="card">
+      <h4>Q3 Project Roadmap</h4>
+
+      <div class="row"><span>Planning</span></div>
+      <div class="bar green"></div>
+
+      <div class="row"><span>Development</span></div>
+      <div class="bar blue"></div>
+
+      <div class="row"><span>Testing</span></div>
+      <div class="bar orange"></div>
+
+      <div class="row"><span>Deployment</span></div>
+      <div class="bar red"></div>
+    </div>
+  </div>
+
+</section>
+
+<section class="stats">
+  Over <b>100,000 organizations</b> worldwide rely on this platform
+</section>
+
+</body>
+</html>
